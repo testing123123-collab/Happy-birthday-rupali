@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Rupali! 🎂✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --val-red: #8e44ad;
+            --deep-pink: #b57edc;
+            --soft-pink: #f5eef8;
+            --cream: #fcf3ff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Quicksand', sans-serif; 
+            background-color: var(--cream); 
+            color: #4a0e0e; 
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- VALENTINE HERO SECTION --- */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            /* Replace with your background image URL */
+            background-image: linear-gradient(rgba(74, 14, 14, 0.4), rgba(255, 77, 109, 0.4)), 
+                              url('your-main-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hero-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            padding: 50px;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 15px 35px rgba(208, 0, 0, 0.2);
+        }
+
+        .val-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: white;
+            text-shadow: 3px 3px 15px rgba(208, 0, 0, 0.8);
+            margin-bottom: 10px;
+        }
+
+        /* --- LOVE LETTER STYLING --- */
+        .love-letter {
+            max-width: 800px;
+            margin: 80px auto;
+            background: white;
+            padding: 60px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            transform: rotate(-1deg);
+        }
+
+        .love-letter::before {
+            content: '💌';
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 3rem;
+        }
+
+        /* --- ROMANTIC POLAROIDS --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            padding: 50px;
+        }
+
+        .polaroid {
+            background: white;
+            padding: 15px 15px 60px 15px;
+            box-shadow: 0 15px 25px rgba(208, 0, 0, 0.1);
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .polaroid img, .polaroid video { 
+            width: 100%; 
+            height: 320px; 
+            object-fit: cover; 
+            border-radius: 5px;
+        }
+
+        .polaroid p {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            text-align: center;
+            margin-top: 20px;
+            color: var(--val-red);
+        }
+
+        .polaroid:hover { transform: scale(1.05) rotate(0deg); z-index: 5; }
+
+        /* --- BUTTONS --- */
+        .btn-valentine {
+            background: var(--val-red);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 30px;
+            box-shadow: 0 8px 20px rgba(208, 0, 0, 0.4);
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-valentine:hover { transform: translateY(-5px) scale(1.05); background: var(--deep-pink); }
+
+        /* --- FLOATING HEARTS --- */
+        .heart {
+            position: fixed;
+            color: var(--deep-pink);
+            font-size: 20px;
+            pointer-events: none;
+            z-index: 999;
+            animation: floatUp 4s linear forwards;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="happy.mp3" type="audio/mpeg">
+    </audio>
+
+    <header>
+        <div class="hero-card">
+            <h1 class="val-title">Happy Birthday, Rupali! 🎂✨</h1>
+            <p style="color: white; font-size: 1.4rem; font-weight: 600;">Wishing you happiness, success, and endless smiles on your special day.</p>
+            <button onclick="startValentine()" class="btn-valentine">Open Your Birthday Surprise 🎉</button>
+        </div>
+    </header>
+
+    <section id="letter-section" style="padding: 20px;">
+        <div class="love-letter">
+            <h2 style="font-family: 'Dancing Script'; font-size: 3rem; color: var(--val-red);">Dear Rupali,</h2>
+            <p style="line-height: 2.2; font-size: 1.25rem; margin-top: 20px;">
+            Happy Birthday! 🎂✨<br><br>
+            Today is all about celebrating you and the positivity you bring to everyone around you.
+            May this birthday bring joy, success, laughter, and unforgettable memories.
+            Your dedication, kindness, and cheerful personality make every workplace brighter.
+            Wishing you a fantastic birthday and a year filled with happiness, prosperity, and beautiful moments.
+            </p>
+            <p style="text-align: right; font-family: 'Dancing Script'; font-size: 2rem; margin-top: 30px;">Best Wishes,<br>Adhithya ✨</p>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 style="text-align: center; font-family: 'Dancing Script'; font-size: 4rem; color: var(--val-red);">Birthday Memories ✨🎂</h2>
+        
+        <div class="gallery">
+            <div class="polaroid" style="transform: rotate(-2deg);">
+                <img src="a.jpg" alt="Memory">
+                <p>You don't need a filter when you have that glow. ✨</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(3deg);">
+                <img src="i4.jpg" alt="Memory">
+                <p>My golden girl looking absolutely stunning. 💛</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(-3deg);">
+                <img src="aa.jpg" alt="Memory" >
+                <p>Pure Happiness</p>
+            </div>
+            
+            <div class="polaroid" style="transform: rotate(3deg);">
+                <img src="i2.png" alt="Memory">
+                <p>My Favorite Smile</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(-3deg);">
+                <img src="d.jpg" alt="Memory">
+                <p>You + Me = Forever. ♾️</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(3deg);">
+                <img src="i5.png" alt="Memory" >
+                <p>Pure Happiness</p>
+            </div>
+
+            <div class="polaroid" style="transform: rotate(-3deg);">
+                <video autoplay loop muted playsinline>
+                    <source src="v1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Let's go on an adventure, Pattu! 🏍️</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(3deg);">
+                <img src="f.jpg" alt="Memory" >
+                <p>So cute, but you are cuter! 🧸</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(-3deg);">
+                <video autoplay loop muted playsinline>
+                    <source src="bb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Pure elegance. 🤍</p>
+            </div>
+
+            <div class="polaroid" style="transform: rotate(3deg);">
+                <img src="c.jpg" alt="Memory" >
+                <p>Pure Happiness</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(-3deg);">
+                <video autoplay loop muted playsinline>
+                    <source src="aaa.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p>"I love this memory so much. 🎞️"r</p>
+            </div>
+            <div class="polaroid" style="transform: rotate(3deg);">
+                <img src="image.png" alt="Memory" >
+                <p>A great day with great people. 💎</p>
+            </div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 120px 20px; background: linear-gradient(0deg, #ffb3c1, #fff0f3);">
+        <h2 class="val-title" style="color: var(--val-red); font-size: 4rem;">Happy Birthday Rupali! 🎂</h2>
+        <p style="font-size: 1.4rem; margin: 20px 0;">May your year be filled with success, happiness and unforgettable memories.</p>
+        <button class="btn-valentine" onclick="createHeartRain()">Celebrate 🎉</button>
+    </footer>
+
+    <script>
+        const music = document.getElementById("bgMusic");
+
+        function startValentine() {
+            music.play().catch(e => console.log("Music play blocked by browser. Click anywhere to play."));
+            document.getElementById('letter-section').scrollIntoView({ behavior: 'smooth' });
+            createHeartRain();
+        }
+
+        function createHeartRain() {
+            for(let i=0; i<30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.classList.add('heart');
+                    heart.innerHTML = ['🎂', '🎉', '🎈', '✨', '🌟', '🎁'][Math.floor(Math.random()*5)];
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.top = '100vh';
+                    document.body.appendChild(heart);
+                    setTimeout(() => heart.remove(), 4000);
+                }, i * 150);
+            }
+        }
+
+        // Automatic slow heart float for background vibe
+        setInterval(() => {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '✨';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = '100vh';
+            heart.style.opacity = '0.5';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 6000);
+        }, 2000);
+
+        // Fallback for browsers that block audio on the first click
+        document.body.addEventListener('click', () => {
+            if (music.paused) music.play();
+        }, { once: true });
+
+        
+    </script>
+    <audio id="bgMusic" loop preload="auto">
+    <source src="happy.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<header>
+    <div class="hero-card">
+        <h1 class="val-title">Happy Birthday, Rupali! 🎂✨</h1>
+        <p style="color: white; font-size: 1.4rem; font-weight: 600;">To my forever Valentine, my Pattu.</p>
+        <button onclick="startValentine()" class="btn-valentine">Open Your Birthday Surprise 🎉</button>
+    </div>
+</header>
+
+<script>
+    const music = document.getElementById("bgMusic");
+
+    function startValentine() {
+        // High volume for the romantic mood
+        music.volume = 0.8; 
+
+        // Start playback immediately on click
+        let playPromise = music.play();
+
+        if (playPromise !== undefined) {
+            playPromise.then(_ => {
+                console.log("Music is now playing for Pattu! 🎶");
+                // Scroll only after music starts for better flow
+                document.getElementById('letter-section').scrollIntoView({ behavior: 'smooth' });
+                createHeartRain();
+            }).catch(error => {
+                console.log("Autoplay failed. Ensure 'happy.mp3' is in the folder.");
+                // Still scroll even if music fails so she sees the letter
+                document.getElementById('letter-section').scrollIntoView({ behavior: 'smooth' });
+            });
+        }
+    }
+
+    // EXTRA SAFETY: If she clicks anywhere on the page, the music starts
+    document.body.addEventListener('click', function() {
+        if (music.paused) {
+            music.play();
+        }
+    }, { once: true });
+
+    
+</script>
+
+</body>
+</html>
